@@ -1,8 +1,8 @@
 {
   "universe": "sector_financial",
   "sector": "Financial Services",
-  "trained_at": "2026-11-22T10:45:49.915813",
-  "n_rows": 7210,
+  "trained_at": "2026-11-29T11:28:24.824109",
+  "n_rows": 7256,
   "feature_cols": [
     "ret_1m",
     "ret_3m",
@@ -32,13 +32,13 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "cpcv_avg_ic": -0.056,
-    "ic": -0.056,
-    "cpcv_avg_hitrate": 0.4886,
-    "hit_rate": 0.4886,
+    "cpcv_avg_ic": -0.0449,
+    "ic": -0.0449,
+    "cpcv_avg_hitrate": 0.4868,
+    "hit_rate": 0.4868,
     "dsr": 0.0,
     "target": "cross_sectional_demeaned",
     "n_folds": 6,
-    "n_train_total": 7210
+    "n_train_total": 7256
   }
 }

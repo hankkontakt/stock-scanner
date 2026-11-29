@@ -1,7 +1,7 @@
 {
   "universe": "sector_consumer_cyc",
   "sector": "Consumer Cyclical",
-  "trained_at": "2026-11-22T10:45:54.051352",
+  "trained_at": "2026-11-29T11:28:28.935416",
   "n_rows": 2897,
   "feature_cols": [
     "ret_1m",
@@ -32,10 +32,10 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "cpcv_avg_ic": -0.0092,
-    "ic": -0.0092,
-    "cpcv_avg_hitrate": 0.5005,
-    "hit_rate": 0.5005,
+    "cpcv_avg_ic": 0.0132,
+    "ic": 0.0132,
+    "cpcv_avg_hitrate": 0.5126,
+    "hit_rate": 0.5126,
     "dsr": 0.0036,
     "target": "cross_sectional_demeaned",
     "n_folds": 6,
