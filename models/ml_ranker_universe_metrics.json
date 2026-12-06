@@ -1,7 +1,7 @@
 {
   "universe": "universe",
-  "trained_at": "2026-11-29T16:33:13.669573",
-  "n_rows": 52154,
+  "trained_at": "2026-12-06T16:42:38.499478",
+  "n_rows": 52065,
   "feature_cols": [
     "ret_1m",
     "ret_3m",
@@ -31,42 +31,42 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "wf_avg_ic": 0.0386,
-    "ic": 0.0386,
-    "wf_avg_spread": 0.0257,
-    "wf_avg_hit_rate": 0.5167,
-    "hit_rate": 0.5167,
+    "wf_avg_ic": 0.0412,
+    "ic": 0.0412,
+    "wf_avg_spread": 0.0275,
+    "wf_avg_hit_rate": 0.51,
+    "hit_rate": 0.51,
     "n_folds": 3,
-    "n_train_total": 52154,
+    "n_train_total": 52065,
     "model_type": "lightgbm_lambdarank_ndcg",
     "n_features": 26,
     "wf_folds": [
       {
-        "train_end": "2024-11-18",
-        "test_start": "2024-11-18",
-        "test_end": "2025-05-18",
-        "ic": 0.0173,
-        "decile_spread": 0.0045,
-        "hit_rate": 0.5228,
-        "n_test": 6670
+        "train_end": "2024-11-25",
+        "test_start": "2024-11-25",
+        "test_end": "2025-05-25",
+        "ic": 0.0353,
+        "decile_spread": 0.0251,
+        "hit_rate": 0.5134,
+        "n_test": 6664
       },
       {
-        "train_end": "2025-05-18",
-        "test_start": "2025-05-18",
-        "test_end": "2025-11-18",
-        "ic": 0.0099,
-        "decile_spread": 0.0211,
-        "hit_rate": 0.5143,
-        "n_test": 6704
+        "train_end": "2025-05-25",
+        "test_start": "2025-05-25",
+        "test_end": "2025-11-25",
+        "ic": 0.0163,
+        "decile_spread": 0.0193,
+        "hit_rate": 0.5151,
+        "n_test": 6701
       },
       {
-        "train_end": "2025-11-18",
-        "test_start": "2025-11-18",
-        "test_end": "2026-05-18",
-        "ic": 0.0887,
-        "decile_spread": 0.0515,
-        "hit_rate": 0.5131,
-        "n_test": 6564
+        "train_end": "2025-11-25",
+        "test_start": "2025-11-25",
+        "test_end": "2026-05-25",
+        "ic": 0.0719,
+        "decile_spread": 0.0382,
+        "hit_rate": 0.5015,
+        "n_test": 6556
       }
     ]
   }
