@@ -1,7 +1,7 @@
 {
   "universe": "sector_consumer_def",
   "sector": "Consumer Defensive",
-  "trained_at": "2026-11-29T11:28:32.899788",
+  "trained_at": "2026-12-06T11:21:05.023524",
   "n_rows": 2250,
   "feature_cols": [
     "ret_1m",
@@ -32,11 +32,11 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "cpcv_avg_ic": 0.0332,
-    "ic": 0.0332,
-    "cpcv_avg_hitrate": 0.488,
-    "hit_rate": 0.488,
-    "dsr": 0.0036,
+    "cpcv_avg_ic": -0.0051,
+    "ic": -0.0051,
+    "cpcv_avg_hitrate": 0.5044,
+    "hit_rate": 0.5044,
+    "dsr": 0.0,
     "target": "cross_sectional_demeaned",
     "n_folds": 6,
     "n_train_total": 2250

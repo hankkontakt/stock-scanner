@@ -1,7 +1,7 @@
 {
   "universe": "sector_industrial",
   "sector": "Industrials",
-  "trained_at": "2026-11-29T11:28:37.420335",
+  "trained_at": "2026-12-06T11:21:09.143137",
   "n_rows": 6035,
   "feature_cols": [
     "ret_1m",
@@ -32,11 +32,11 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "cpcv_avg_ic": -0.0085,
-    "ic": -0.0085,
-    "cpcv_avg_hitrate": 0.5003,
-    "hit_rate": 0.5003,
-    "dsr": 0.0,
+    "cpcv_avg_ic": 0.0236,
+    "ic": 0.0236,
+    "cpcv_avg_hitrate": 0.5086,
+    "hit_rate": 0.5086,
+    "dsr": 0.0036,
     "target": "cross_sectional_demeaned",
     "n_folds": 6,
     "n_train_total": 6035

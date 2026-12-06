@@ -1,7 +1,7 @@
 {
   "universe": "smallcap",
-  "trained_at": "2026-11-29T11:28:53.346329",
-  "n_rows": 14203,
+  "trained_at": "2026-12-06T11:21:24.158385",
+  "n_rows": 14206,
   "feature_cols": [
     "ret_1m",
     "ret_3m",
@@ -31,13 +31,13 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "cpcv_avg_ic": 0.0677,
-    "ic": 0.0677,
-    "cpcv_avg_hitrate": 0.5136,
-    "hit_rate": 0.5136,
-    "dsr": 0.0036,
+    "cpcv_avg_ic": 0.0486,
+    "ic": 0.0486,
+    "cpcv_avg_hitrate": 0.5125,
+    "hit_rate": 0.5125,
+    "dsr": 0.0,
     "target": "cross_sectional_demeaned",
     "n_folds": 6,
-    "n_train_total": 14203
+    "n_train_total": 14206
   }
 }
