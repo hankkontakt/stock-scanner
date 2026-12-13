@@ -1,8 +1,8 @@
 {
   "universe": "sector_tech",
   "sector": "Technology",
-  "trained_at": "2026-12-06T11:20:49.738335",
-  "n_rows": 6371,
+  "trained_at": "2026-12-13T17:02:35.705990",
+  "n_rows": 6372,
   "feature_cols": [
     "ret_1m",
     "ret_3m",
@@ -32,13 +32,13 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "cpcv_avg_ic": -0.0026,
-    "ic": -0.0026,
-    "cpcv_avg_hitrate": 0.5004,
-    "hit_rate": 0.5004,
+    "cpcv_avg_ic": -0.027,
+    "ic": -0.027,
+    "cpcv_avg_hitrate": 0.505,
+    "hit_rate": 0.505,
     "dsr": 0.0,
     "target": "cross_sectional_demeaned",
     "n_folds": 6,
-    "n_train_total": 6371
+    "n_train_total": 6372
   }
 }
