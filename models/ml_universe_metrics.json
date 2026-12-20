@@ -1,6 +1,6 @@
 {
   "universe": "universe",
-  "trained_at": "2026-12-13T17:02:32.417907",
+  "trained_at": "2026-12-20T09:06:06.209495",
   "n_rows": 52310,
   "feature_cols": [
     "ret_1m",
@@ -31,10 +31,10 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "cpcv_avg_ic": 0.0129,
-    "ic": 0.0129,
-    "cpcv_avg_hitrate": 0.5121,
-    "hit_rate": 0.5121,
+    "cpcv_avg_ic": 0.0027,
+    "ic": 0.0027,
+    "cpcv_avg_hitrate": 0.5099,
+    "hit_rate": 0.5099,
     "dsr": 0.0,
     "target": "cross_sectional_demeaned",
     "n_folds": 6,

@@ -1,7 +1,7 @@
 {
   "universe": "sector_healthcare",
   "sector": "Healthcare",
-  "trained_at": "2026-12-13T17:02:38.573182",
+  "trained_at": "2026-12-20T09:06:14.239152",
   "n_rows": 3277,
   "feature_cols": [
     "ret_1m",
@@ -32,11 +32,11 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "cpcv_avg_ic": -0.0766,
-    "ic": -0.0766,
-    "cpcv_avg_hitrate": 0.4971,
-    "hit_rate": 0.4971,
-    "dsr": 0.0,
+    "cpcv_avg_ic": -0.0041,
+    "ic": -0.0041,
+    "cpcv_avg_hitrate": 0.5072,
+    "hit_rate": 0.5072,
+    "dsr": 0.0036,
     "target": "cross_sectional_demeaned",
     "n_folds": 6,
     "n_train_total": 3277
