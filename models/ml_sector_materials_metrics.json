@@ -1,8 +1,8 @@
 {
   "universe": "sector_materials",
   "sector": "Basic Materials",
-  "trained_at": "2026-12-20T09:06:33.189608",
-  "n_rows": 2479,
+  "trained_at": "2026-12-27T09:55:57.658490",
+  "n_rows": 2433,
   "feature_cols": [
     "ret_1m",
     "ret_3m",
@@ -32,13 +32,13 @@
     "kurtosis_30d"
   ],
   "test_metrics": {
-    "cpcv_avg_ic": 0.0045,
-    "ic": 0.0045,
-    "cpcv_avg_hitrate": 0.4982,
-    "hit_rate": 0.4982,
-    "dsr": 0.0,
+    "cpcv_avg_ic": 0.0049,
+    "ic": 0.0049,
+    "cpcv_avg_hitrate": 0.5015,
+    "hit_rate": 0.5015,
+    "dsr": 0.0036,
     "target": "cross_sectional_demeaned",
     "n_folds": 6,
-    "n_train_total": 2479
+    "n_train_total": 2433
   }
 }
