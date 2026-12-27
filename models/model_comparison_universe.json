@@ -1,9 +1,9 @@
 {
-  "ranker_ic": 0.0407,
-  "xgboost_ic": 0.0627,
-  "ic_improvement": -0.022,
-  "ranker_spread": 0.0323,
-  "xgboost_spread": 0.0317,
+  "ranker_ic": 0.0349,
+  "xgboost_ic": 0.038,
+  "ic_improvement": -0.0031,
+  "ranker_spread": 0.0235,
+  "xgboost_spread": 0.0322,
   "ranker_significant": true,
   "winner": "xgboost",
   "deploy_ranker": false
